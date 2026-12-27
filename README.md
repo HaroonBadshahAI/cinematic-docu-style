@@ -4,9 +4,9 @@ An agent skill for planning, directing, scoring, animating, and verifying **Netf
 
 ## Install
 
-`ash
+```bash
 npx skills add HaroonBadshahAI/cinematic-docu-style
-`
+```
 
 Or copy this folder into your agent's global skills directory (e.g., `~/.gemini/config/skills/cinematic-docu-style` or `~/.agents/skills/cinematic-docu-style`).
 
